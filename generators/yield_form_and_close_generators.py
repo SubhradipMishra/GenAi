@@ -14,6 +14,6 @@ def full_menu():
 
 for menu in full_menu():
     print(menu)
-
+ 
 fullMenu  = full_menu()
 fullMenu.close() 
